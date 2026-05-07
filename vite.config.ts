@@ -9,6 +9,8 @@ export default defineConfig({
       // Автоматически обновлять service worker, когда есть новая версия
       registerType: 'autoUpdate',
       manifest: {
+        start_url: '/',
+
         theme_color: '#8936FF',
         background_color: '#2EC6FE',
         icons: [
